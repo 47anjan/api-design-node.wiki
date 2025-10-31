@@ -1,4 +1,4 @@
-Welcome to the api-design-node wiki!
+Welcome to the api-design-node wiki
 ```markdown
 # API Design Node - Wiki
 
